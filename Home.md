@@ -1,0 +1,2 @@
+# Дополнения
+- Если нужна доп проверка валидации полей в диких браузерах. Можно использовать плагин http://wpcraft.ru/required-html5-polyfill-dobavlyaem-dop-validatsiyu-k-formam-s-jquery-dlya-dikih-brauzerov-v-wordpress/
